@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-15",
+  "records": 8799,
+  "sha256": "9de8b3cc755ad1d78f3686bcdff670bf23da13eb445c9db391affe58924422b6",
+  "bytes": 915338,
+  "travelerData": false,
+  "airportSourceRevision": "0ebaf2a8ab955eb542f84b7b5960ecf563f64edc",
+  "timezoneLibrary": "tz-lookup@6.1.25",
+  "databaseLicense": "ODbL-1.0; underlying contents retain separate source rights",
+  "licenseURL": "https://opendatacommons.org/licenses/odbl/odbl-10.txt"
+}
